@@ -3,17 +3,18 @@ project:
   output-dir: docs
   resources:
     - .nojekyll
-    - images/author/Bakti.png
+    - images/author/Foto.png
     - epub-reader.html
     - assets/epub-reader.js
+  
 
 book:
-  title: "Quarto Template"
-  author: "Bakti Siregar, M.Sc."
+  title: "Praktikum Pengantar Statistika"
+  author: "Vinsheilla Christie"
   date: today
   description: "Deskripsi singkat tentang buku"
-  cover-image: images/Cover.png
-  repo-url: https://github.com/pakardata1/ebook-template-quarto.git
+  cover-image: images/Cover New.png
+  repo-url: https://github.com/Vins-arch/Quarto_Template-2.git
   repo-actions: [edit, issue]
   sidebar:
     tools:
@@ -27,10 +28,11 @@ book:
         aria-label: Pratinjau EPUB
   chapters:
     - index.qmd
-    - chapters/bab-1.qmd
-    - chapters/bab-2.qmd
+    - chapters/bab-9.qmd
+    - chapters/bab-10.qmd
     - chapters/bab-3.qmd
     - references/referensi.qmd
+    
 
 bibliography:
   - references/book.bib
