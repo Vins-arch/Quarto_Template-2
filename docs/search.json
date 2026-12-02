@@ -570,6 +570,16 @@
     ]
   },
   {
+    "objectID": "chapters/bab-11.html#interpretasi-bab-11",
+    "href": "chapters/bab-11.html#interpretasi-bab-11",
+    "title": "3  Uji z dan Uji t",
+    "section": "3.16 Interpretasi bab 11",
+    "text": "3.16 Interpretasi bab 11\nPemilihan Uji:\nUji z dipakai jika varians populasi (\\(\\sigma\\)) diketahui atau sampel sangat besar (\\(n\\) besar). Jika \\(\\sigma\\) tidak diketahui (kondisi yang paling sering ditemui di lapangan), uji t wajib digunakan.\n3 Jenis Uji t Utama:\n\nSatu Sampel: Membandingkan nilai rata-rata sampel dengan suatu angka standar/acuan.\nDua Sampel Independen: Membandingkan dua kelompok yang saling bebas (misalnya Uji A/B atau dua lokasi berbeda). Disarankan memakai Uji t Welch daripada uji pooled karena lebih aman terhadap perbedaan varians.\nDua Sampel Berpasangan: Membandingkan dua pengamatan pada unit yang sama (misalnya skor pre-test vs post-test). Uji ini fokus pada selisih pengamatan sehingga dapat mengeliminasi variasi antarindividu dan meningkatkan kepekaan analisis.\n\nAsumsi & Ukuran Efek:\nUji t membutuhkan sampel yang berdistribusi normal (terutama untuk \\(n &lt; 15\\)), yang bisa dicek visual lewat QQ-plot. Selain p-value, besarnya dampak perbedaan perlu diukur menggunakan effect size (seperti Cohen’s \\(d\\)) dan selang kepercayaan (CI).\nEvaluasi Perubahan (Gain Score):\nUntuk eksperimen pre-post antarkelompok, analisis sebaiknya menggunakan gain score (selisih post dikurangi pre) daripada nilai post-test saja agar tidak terdistorsi oleh perbedaan kemampuan awal subjek.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji z dan Uji t</span>"
+    ]
+  },
+  {
     "objectID": "references/referensi.html",
     "href": "references/referensi.html",
     "title": "Referensi",
