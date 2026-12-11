@@ -460,7 +460,6 @@ Rumusan H0 menentukan siapa yang diuntungkan oleh keraguan. Pilihan itu harus di
 pada konsekuensi kesalahan di dunia nyata, ditetapkan sebelum data dilihat, dan dilaporkan secara
 terbuka.
 
-## Latihan Utama: Umur Baterai Ponsel
 ### Latihan Utama: Umur Baterai Ponsel
 
 Konteks: Produsen mengklaim baterai ponselnya bertahan rata-rata 20 jam pemakaian normal.
