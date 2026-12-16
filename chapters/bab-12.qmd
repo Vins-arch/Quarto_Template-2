@@ -266,7 +266,6 @@ F = summary(aov(skor ~ metode, data = dua))[[1]][["F value"]][1])
 
 - Homoskedastisitas (Kesamaan Varians): Kondisi di mana penyebaran data (varians) di setiap kelompok kurang lebih sama besar.
 
-
 ```{r}
 res <- residuals(model_metode)
 par(mfrow = c(1, 2))
